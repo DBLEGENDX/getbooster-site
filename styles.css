@@ -80,6 +80,9 @@ b { color: var(--text); font-weight: 700; }
 .discord-btn { padding: 9px 12px; color: var(--y); }
 .discord-btn svg { width: 22px; height: 17px; fill: currentColor; display: block; }
 .discord-btn:hover { background: var(--y-soft); box-shadow: 0 10px 24px -10px rgba(255, 179, 0, .5); }
+.download-btn { padding: 8px 12px; color: var(--y); }
+.download-btn svg { width: 18px; height: 18px; display: block; }
+.download-btn:hover { background: var(--y-soft); box-shadow: 0 10px 24px -10px rgba(255, 179, 0, .5); }
 
 /* ===== Nav ===== */
 .nav {
