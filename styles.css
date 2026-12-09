@@ -75,6 +75,12 @@ b { color: var(--text); font-weight: 700; }
 .btn-ghost { background: var(--card-2); border-color: var(--line-2); color: var(--text); }
 .btn-ghost:hover { border-color: var(--y-line); transform: translateY(-2px); }
 
+/* Nav actions (Discord + CTA) */
+.nav-actions { display: flex; align-items: center; gap: 10px; }
+.discord-btn { padding: 9px 12px; color: var(--y); }
+.discord-btn svg { width: 22px; height: 17px; fill: currentColor; display: block; }
+.discord-btn:hover { background: var(--y-soft); box-shadow: 0 10px 24px -10px rgba(255, 179, 0, .5); }
+
 /* ===== Nav ===== */
 .nav {
   position: sticky; top: 0; z-index: 50;
